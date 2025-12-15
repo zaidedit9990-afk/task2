@@ -1,0 +1,154 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+}
+
+/* FORM CONTAINER (Login) */
+.form-container {
+    max-width: 350px;
+    margin: 100px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.form-container .title {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.sign {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #1877f2;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #1877f2;
+    padding: 10px 20px;
+    color: white;
+}
+
+.navbar input {
+    padding: 8px;
+    border-radius: 20px;
+    border: none;
+}
+
+.profile {
+    background: white;
+    color: #1877f2;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* LAYOUT */
+.main {
+    display: flex;
+    margin-top: 10px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 200px;
+    padding: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px;
+    color: black;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background: #ddd;
+    border-radius: 8px;
+}
+
+/* FEED */
+.feed {
+    flex: 1;
+    padding: 20px;
+}
+
+/* STORIES */
+.stories {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.story {
+    width: 80px;
+    height: 120px;
+    background: #1877f2;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+/* POSTS */
+.post {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.post img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* POST TEXT + SEE MORE */
+.post-text {
+    max-height: 40px;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    line-height: 20px;
+    margin-top: 10px;
+}
+
+.post-text.show {
+    max-height: 300px;
+}
+
+.see-more {
+    color: #1877f2;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
